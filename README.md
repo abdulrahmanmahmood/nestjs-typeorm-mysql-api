@@ -367,21 +367,105 @@ export class Payment {
 - **Memory Management** - Proper resource cleanup
 - **Logging** - Structured logging for debugging
 
-## 📜 License
+## 👨‍💻 About the Developer
 
-This project is [MIT licensed](LICENSE).
+<p align="center">
+  <img src="https://img.shields.io/badge/Developer-Abdulrahman%20Mahmoud-blue?style=for-the-badge&logo=github" alt="Developer" />
+</p>
+
+**Abdulrahman Mahmoud** - Full Stack Developer & Software Engineer
+
+- 🌟 Passionate about building scalable and efficient backend systems
+- 💼 Experienced in modern web technologies and cloud architecture
+- 🎯 Focused on clean code, best practices, and software craftsmanship
+- 📫 Connect with me: [LinkedIn](https://linkedin.com/in/abdulrahmanmahmood) | [GitHub](https://github.com/abdulrahmanmahmood)
+
+
+## 🛡️ Security & Best Practices
+
+- **Input Validation** - All inputs are validated using class-validator
+- **Error Handling** - Comprehensive error handling with proper HTTP status codes
+- **TypeScript Strict Mode** - Enhanced type safety and error prevention
+- **Database Transactions** - ACID compliance for data integrity
+- **Environment Variables** - Secure configuration management
+- **Logging** - Structured logging for monitoring and debugging
+
+## 🎯 Learning Objectives Demonstrated
+
+This project showcases proficiency in:
+
+### Backend Development
+- **RESTful API Design** - Proper HTTP methods, status codes, and resource naming
+- **Database Design** - Normalized schema with proper relationships
+- **ORM Integration** - TypeORM with migrations and repositories
+- **Dependency Injection** - Inversion of Control for better testing
+
+### Software Engineering
+- **Clean Architecture** - Layered architecture with separation of concerns
+- **SOLID Principles** - Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion
+- **Design Patterns** - Repository, Factory, Decorator, and Observer patterns
+- **Test Driven Development** - Unit tests, integration tests, and E2E tests
+
+### DevOps & Quality
+- **Code Quality Tools** - ESLint, Prettier, and TypeScript strict mode
+- **Testing Strategy** - Comprehensive test coverage with Jest
+- **Documentation** - Clear API documentation and code comments
+- **Version Control** - Git best practices with meaningful commits
+
+## 🌟 Key Technical Achievements
+
+- 🎯 **Type Safety**: 100% TypeScript implementation with strict mode
+- 🔧 **Modular Architecture**: Feature-based modules for scalability
+- 🧪 **Test Coverage**: Comprehensive unit and E2E test suite
+- 📊 **Code Quality**: ESLint + Prettier for consistent code style
+- 🏥 **Health Monitoring**: Built-in health checks and monitoring
+- 🛡️ **Error Handling**: Robust error handling and validation
+- 📝 **Documentation**: Comprehensive API and code documentation
+- 🚀 **Performance**: Optimized database queries and efficient algorithms
+
+## 🔮 Future Enhancements
+
+- [ ] **Authentication & Authorization** - JWT-based auth system
+- [ ] **API Rate Limiting** - Throttling and request limiting
+- [ ] **Caching Layer** - Redis integration for better performance
+- [ ] **Microservices** - Split into microservices architecture
+- [ ] **Message Queues** - Implement async processing with Bull/Redis
+- [ ] **API Versioning** - Support for multiple API versions
+- [ ] **Swagger Documentation** - Interactive API documentation
+- [ ] **Docker Containerization** - Container-based deployment
+- [ ] **CI/CD Pipeline** - Automated testing and deployment
+- [ ] **Monitoring & Analytics** - Application performance monitoring
 
 ## 🙏 Acknowledgments
 
-- **NestJS Team** - For the amazing framework
-- **TypeORM Team** - For the excellent ORM
-- **Community** - For continuous inspiration and support
+- **NestJS Team** - For creating an amazing and powerful framework
+- **TypeORM Team** - For providing excellent ORM capabilities
+- **Open Source Community** - For continuous inspiration and collaboration
+- **MySQL Team** - For reliable database management system
+
+## 📞 Support & Contact
+
+If you have any questions, suggestions, or want to collaborate:
+
+
+- 💼 **LinkedIn**: [Abdulrahman Mahmoud](https://linkedin.com/in/abdulrahmanmahmood)
+- 🐙 **GitHub**: [@abdulrahmanmahmood](https://github.com/abdulrahmanmahmood)
+
 
 ---
 
-<p align="center">
-  <strong>Built with ❤️ using modern web technologies</strong>
-</p>
+<div align="center">
+
+### 💎 **Crafted with Excellence by Abdulrahman Mahmoud** 💎
+
+<img src="https://img.shields.io/badge/Made%20with-❤️-red?style=for-the-badge" alt="Made with Love" />
+<img src="https://img.shields.io/badge/Built%20by-Abdulrahman%20Mahmoud-blue?style=for-the-badge&logo=github" alt="Built by Abdulrahman Mahmoud" />
+
+**"Code is like humor. When you have to explain it, it's bad."** - *Cory House*
+
+*Passionate about creating robust, scalable, and maintainable software solutions*
+
+</div>
 
 <p align="center">
   <a href="#top">⬆️ Back to Top</a>
