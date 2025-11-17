@@ -1,98 +1,388 @@
+# 🚀 NestJS Payment API with TypeORM & MySQL
+
 <p align="center">
-  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
+  <img src="https://nestjs.com/img/logo-small.svg" width="120" alt="NestJS Logo" />
 </p>
 
-[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
-[circleci-url]: https://circleci.com/gh/nestjs/nest
-
-  <p align="center">A progressive <a href="http://nodejs.org" target="_blank">Node.js</a> framework for building efficient and scalable server-side applications.</p>
-    <p align="center">
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/dm/@nestjs/common.svg" alt="NPM Downloads" /></a>
-<a href="https://circleci.com/gh/nestjs/nest" target="_blank"><img src="https://img.shields.io/circleci/build/github/nestjs/nest/master" alt="CircleCI" /></a>
-<a href="https://discord.gg/G7Qnnhy" target="_blank"><img src="https://img.shields.io/badge/discord-online-brightgreen.svg" alt="Discord"/></a>
-<a href="https://opencollective.com/nest#backer" target="_blank"><img src="https://opencollective.com/nest/backers/badge.svg" alt="Backers on Open Collective" /></a>
-<a href="https://opencollective.com/nest#sponsor" target="_blank"><img src="https://opencollective.com/nest/sponsors/badge.svg" alt="Sponsors on Open Collective" /></a>
-  <a href="https://paypal.me/kamilmysliwiec" target="_blank"><img src="https://img.shields.io/badge/Donate-PayPal-ff3f59.svg" alt="Donate us"/></a>
-    <a href="https://opencollective.com/nest#sponsor"  target="_blank"><img src="https://img.shields.io/badge/Support%20us-Open%20Collective-41B883.svg" alt="Support us"></a>
-  <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow" alt="Follow us on Twitter"></a>
+<p align="center">
+  Enterprise-grade REST API built with modern technologies and best practices
 </p>
-  <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
-  [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
 
-## Description
+<p align="center">
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Jest-323330?style=for-the-badge&logo=Jest&logoColor=white" alt="Jest" />
+  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
+</p>
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+## 📋 Table of Contents
 
-## Project setup
+- [Overview](#overview)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Architecture](#architecture)
+- [Getting Started](#getting-started)
+- [API Documentation](#api-documentation)
+- [Testing](#testing)
+- [Code Quality](#code-quality)
+- [Project Structure](#project-structure)
+- [Development Patterns](#development-patterns)
+- [Contributing](#contributing)
 
-```bash
-$ pnpm install
+## 🎯 Overview
+
+This project demonstrates professional backend development using **NestJS** framework with **TypeORM** and **MySQL**. It showcases modern software architecture patterns, clean code principles, and industry best practices for building scalable, maintainable enterprise applications.
+
+### Key Highlights
+
+- ✅ **Clean Architecture** - Separation of concerns with modular design
+- ✅ **SOLID Principles** - Dependency injection and interface segregation
+- ✅ **Type Safety** - Full TypeScript implementation
+- ✅ **Database ORM** - TypeORM with MySQL integration
+- ✅ **Comprehensive Testing** - Unit and E2E test coverage
+- ✅ **Code Quality** - ESLint, Prettier, and strict TypeScript configs
+- ✅ **Health Monitoring** - Built-in health check endpoints
+- ✅ **Production Ready** - Error handling, validation, and logging
+
+## ✨ Features
+
+### 💳 Payment Management
+- Create, read, update, and delete payment records
+- Data validation and sanitization
+- Business logic separation
+- Error handling and logging
+
+### 🏥 Health Monitoring
+- Application health status endpoints
+- Database connectivity checks
+- Service availability monitoring
+- Production readiness indicators
+
+### 🛡️ Code Quality & Security
+- Input validation with DTOs
+- TypeScript strict mode
+- Comprehensive error handling
+- Automated code formatting and linting
+
+## 🛠️ Tech Stack
+
+### Core Framework
+- **NestJS** - Progressive Node.js framework
+- **TypeScript** - Type-safe JavaScript superset
+- **Node.js** - JavaScript runtime environment
+
+### Database & ORM
+- **MySQL** - Relational database management system
+- **TypeORM** - Object-Relational Mapping library
+- **mysql2** - MySQL client for Node.js
+
+### Development Tools
+- **Jest** - Testing framework with coverage reports
+- **ESLint** - JavaScript/TypeScript linting utility
+- **Prettier** - Code formatter for consistent style
+- **ts-node** - TypeScript execution environment
+
+### Package Management
+- **pnpm** - Fast, disk space efficient package manager
+
+## 🏗️ Architecture
+
+```
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│   Controllers   │    │    Services     │    │   Entities      │
+│   (HTTP Layer)  │───▶│ (Business Logic)│───▶│  (Data Models)  │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+         │                       │                       │
+         ▼                       ▼                       ▼
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│      DTOs       │    │   Repositories  │    │    Database     │
+│  (Validation)   │    │ (Data Access)   │    │     (MySQL)     │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
 ```
 
-## Compile and run the project
+### Design Patterns Used
 
+- **Dependency Injection** - Loose coupling and testability
+- **Repository Pattern** - Data access abstraction
+- **DTO Pattern** - Data validation and transfer
+- **Module Pattern** - Feature-based organization
+- **Decorator Pattern** - Metadata and validation
+- **Factory Pattern** - Object creation abstraction
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or higher)
+- MySQL (v8.0 or higher)
+- pnpm (recommended) or npm
+
+### Installation
+
+1. **Clone the repository**
 ```bash
-# development
-$ pnpm run start
-
-# watch mode
-$ pnpm run start:dev
-
-# production mode
-$ pnpm run start:prod
+git clone https://github.com/your-username/nestjs-typeorm-mysql-api.git
+cd nestjs-typeorm-mysql-api
 ```
 
-## Run tests
-
+2. **Install dependencies**
 ```bash
-# unit tests
-$ pnpm run test
-
-# e2e tests
-$ pnpm run test:e2e
-
-# test coverage
-$ pnpm run test:cov
+pnpm install
 ```
 
-## Deployment
-
-When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
-
-If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
-
+3. **Environment Configuration**
 ```bash
-$ pnpm install -g @nestjs/mau
-$ mau deploy
+# Create .env file
+cp .env.example .env
+
+# Configure your database connection
+DB_HOST=localhost
+DB_PORT=3306
+DB_USERNAME=your_username
+DB_PASSWORD=your_password
+DB_DATABASE=nest_api
 ```
 
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
+4. **Database Setup**
+```bash
+# Create database
+mysql -u root -p -e "CREATE DATABASE nest_api;"
 
-## Resources
+# Run migrations (if available)
+pnpm run migration:run
+```
 
-Check out a few resources that may come in handy when working with NestJS:
+5. **Start the application**
+```bash
+# Development mode with hot reload
+pnpm run start:dev
 
-- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
-- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
-- To dive deeper and get more hands-on experience, check out our official video [courses](https://courses.nestjs.com/).
-- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few clicks.
-- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
-- Need help with your project (part-time to full-time)? Check out our official [enterprise support](https://enterprise.nestjs.com).
-- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and [LinkedIn](https://linkedin.com/company/nestjs).
-- Looking for a job, or have a job to offer? Check out our official [Jobs board](https://jobs.nestjs.com).
+# Production mode
+pnpm run start:prod
+```
 
-## Support
+The API will be available at `http://localhost:3000`
 
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
+## 📚 API Documentation
 
-## Stay in touch
+### Payment Endpoints
 
-- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
+| Method | Endpoint | Description | Body |
+|--------|----------|-------------|------|
+| `GET` | `/payment` | Get all payments | - |
+| `GET` | `/payment/:id` | Get payment by ID | - |
+| `POST` | `/payment` | Create new payment | `CreatePaymentDto` |
+| `PUT` | `/payment/:id` | Update payment | `UpdatePaymentDto` |
+| `DELETE` | `/payment/:id` | Delete payment | - |
 
-## License
+### Health Check Endpoints
 
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `GET` | `/health` | Application health status |
+| `GET` | `/health/database` | Database connectivity |
+
+### Example Request/Response
+
+**Create Payment**
+```bash
+POST /payment
+Content-Type: application/json
+
+{
+  "amount": 100.50,
+  "currency": "USD",
+  "description": "Product purchase"
+}
+```
+
+**Response**
+```json
+{
+  "id": 1,
+  "amount": 100.50,
+  "currency": "USD",
+  "description": "Product purchase",
+  "createdAt": "2024-01-01T00:00:00.000Z",
+  "updatedAt": "2024-01-01T00:00:00.000Z"
+}
+```
+
+## 🧪 Testing
+
+### Running Tests
+
+```bash
+# Unit tests
+pnpm run test
+
+# Watch mode for development
+pnpm run test:watch
+
+# End-to-end tests
+pnpm run test:e2e
+
+# Test coverage report
+pnpm run test:cov
+```
+
+### Test Structure
+
+```
+test/
+├── unit/                 # Unit tests
+│   ├── payment.service.spec.ts
+│   ├── payment.controller.spec.ts
+│   └── health.controller.spec.ts
+├── e2e/                  # End-to-end tests
+│   └── payment.e2e-spec.ts
+└── fixtures/             # Test data and mocks
+```
+
+### Testing Best Practices
+
+- **Isolated Tests** - Each test is independent
+- **Mocked Dependencies** - External services are mocked
+- **Comprehensive Coverage** - Business logic and edge cases
+- **Readable Assertions** - Clear test descriptions and expectations
+
+## 🎨 Code Quality
+
+### Linting & Formatting
+
+```bash
+# Run ESLint
+pnpm run lint
+
+# Fix ESLint issues
+pnpm run lint:fix
+
+# Format code with Prettier
+pnpm run format
+```
+
+### Code Standards
+
+- **TypeScript Strict Mode** - Enhanced type checking
+- **ESLint Configuration** - Consistent code style
+- **Prettier Integration** - Automated code formatting
+- **Husky Git Hooks** - Pre-commit quality checks
+- **Import Sorting** - Organized import statements
+
+## 📁 Project Structure
+
+```
+src/
+├── main.ts                    # Application entry point
+├── app.module.ts             # Root application module
+├── app.controller.ts         # Main application controller
+├── app.service.ts           # Main application service
+├── payment/                 # Payment feature module
+│   ├── payment.module.ts    # Payment module
+│   ├── payment.controller.ts # Payment HTTP endpoints
+│   ├── payment.service.ts   # Payment business logic
+│   ├── dto/                 # Data Transfer Objects
+│   │   ├── create-payment.dto.ts
+│   │   └── update-payment.dto.ts
+│   └── entities/            # Database entities
+│       └── payment.entity.ts
+└── health/                  # Health check module
+    ├── health.module.ts
+    └── health.controller.ts
+```
+
+## 🏛️ Development Patterns
+
+### Dependency Injection
+```typescript
+@Injectable()
+export class PaymentService {
+  constructor(
+    @InjectRepository(Payment)
+    private paymentRepository: Repository<Payment>
+  ) {}
+}
+```
+
+### DTO Validation
+```typescript
+export class CreatePaymentDto {
+  @IsNumber()
+  @IsPositive()
+  amount: number;
+
+  @IsString()
+  @Length(3, 3)
+  currency: string;
+}
+```
+
+### Error Handling
+```typescript
+@Catch(HttpException)
+export class HttpExceptionFilter implements ExceptionFilter {
+  catch(exception: HttpException, host: ArgumentsHost) {
+    // Custom error handling logic
+  }
+}
+```
+
+### Database Entity
+```typescript
+@Entity()
+export class Payment {
+  @PrimaryGeneratedColumn()
+  id: number;
+
+  @Column('decimal', { precision: 10, scale: 2 })
+  amount: number;
+
+  @CreateDateColumn()
+  createdAt: Date;
+}
+```
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+### Development Guidelines
+
+- Follow TypeScript and ESLint rules
+- Write tests for new features
+- Update documentation for API changes
+- Use conventional commit messages
+- Ensure all tests pass before submitting
+
+## 📊 Performance & Monitoring
+
+- **Health Checks** - Built-in monitoring endpoints
+- **Error Tracking** - Comprehensive error handling
+- **Database Optimization** - Efficient queries and indexing
+- **Memory Management** - Proper resource cleanup
+- **Logging** - Structured logging for debugging
+
+## 📜 License
+
+This project is [MIT licensed](LICENSE).
+
+## 🙏 Acknowledgments
+
+- **NestJS Team** - For the amazing framework
+- **TypeORM Team** - For the excellent ORM
+- **Community** - For continuous inspiration and support
+
+---
+
+<p align="center">
+  <strong>Built with ❤️ using modern web technologies</strong>
+</p>
+
+<p align="center">
+  <a href="#top">⬆️ Back to Top</a>
+</p>
